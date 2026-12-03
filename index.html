@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Depot Second Glow — Une seconde vie, un nouveau Glow !</title>
+  <meta name="description" content="Depot Second Glow : vêtements, maison et accessoires de qualité à petits prix. Consommation responsable et mode accessible." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-white">
+
+  <!-- ================= HEADER / NAV ================= -->
+  <header class="header" id="header">
+    <div class="top-bar">
+      <div class="container top-bar-inner">
+        <p class="top-bar-text">♻️ Livraison rapide · Paiement sécurisé · Retours sous 7 jours</p>
+        <a href="https://instagram.com/depot_second_glow" target="_blank" rel="noopener" class="top-bar-insta">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.31-1.46.72-2.13 1.39C1.34 2.69.93 3.36.62 4.14.32 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.46 1.39 2.13.67.67 1.34 1.08 2.13 1.39.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56.79-.31 1.46-.72 2.13-1.39.67-.67 1.08-1.34 1.39-2.13.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91-.31-.79-.72-1.46-1.39-2.13C21.31 1.34 20.64.93 19.86.62 19.1.32 18.22.13 16.95.07 15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84zM12 16a4 4 0 1 1 4-4 4 4 0 0 1-4 4zm6.41-11.85a1.44 1.44 0 1 0 1.44 1.44 1.44 1.44 0 0 0-1.44-1.44z"/></svg>
+          <span>@depot_second_glow</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="container header-main">
+      <a href="#" class="logo" aria-label="Accueil Depot Second Glow">
+        <span class="logo-mark">🎀</span>
+        <span class="logo-text">Depot <em>Second Glow</em></span>
+      </a>
+
+      <form class="search-bar" id="searchForm" role="search">
+        <input class="form-control" type="search" id="searchInput" placeholder="Rechercher un article, une marque, une catégorie…" aria-label="Rechercher" />
+        <button type="submit" aria-label="Lancer la recherche">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </button>
+      </form>
+
+      <button class="navbar-toggler d-lg-none ms-auto" id="menuToggle" type="button"
+        data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav"
+        aria-expanded="false" aria-label="Ouvrir le menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </div>
+
+    <nav class="main-nav navbar navbar-expand-lg p-0" aria-label="Navigation principale">
+      <div class="container">
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0 nav-list">
+            <li class="nav-item"><a href="#accueil" class="nav-link active">Accueil</a></li>
+            <li class="nav-item"><a href="#categories" class="nav-link">Catégories</a></li>
+            <li class="nav-item"><a href="#nouveautes" class="nav-link">Nouveautés</a></li>
+            <li class="nav-item"><a href="#promotions" class="nav-link">Promotions</a></li>
+            <li class="nav-item"><a href="#mission" class="nav-link">Notre mission</a></li>
+            <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+          <div class="nav-actions py-2">
+            <button class="btn btn-outline" data-filter="all">Tout voir</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="accueil">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <span class="badge">♻️ Consommation responsable</span>
+          <h1>Une seconde vie,<br/><em>un nouveau Glow !</em> ✨</h1>
+          <p class="hero-lead">
+            Des vêtements, meubles, accessoires et articles de maison sélectionnés avec soin,
+            en bon état et à petits prix. Faites de bonnes affaires tout en réduisant le gaspillage.
+          </p>
+          <div class="hero-actions">
+            <a href="#categories" class="btn btn-primary">Découvrir les catégories</a>
+            <a href="#nouveautes" class="btn btn-ghost">Voir les nouveautés</a>
+          </div>
+          <ul class="hero-features">
+            <li>👗 Mode accessible</li>
+            <li>🏡 Seconde vie</li>
+            <li>✨ Qualité avant tout</li>
+            <li>💗 Économiser avec style</li>
+          </ul>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-card card-1">👗</div>
+          <div class="hero-card card-2">👜</div>
+          <div class="hero-card card-3">🏡</div>
+          <div class="hero-card card-4">✨</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CATEGORIES ================= -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-head">
+          <h2>Catégories</h2>
+          <p>Explorez notre sélection par univers</p>
+        </div>
+
+        <div class="category-grid row g-3">
+          <button class="category-card col-6 col-md-4 col-lg-2" data-filter="vetements">
+            <span class="cat-icon">👗</span>
+            <h3>Vêtements</h3>
+            <p class="cat-count">Femme · Homme · Enfant</p>
+          </button>
+          <button class="category-card col-6 col-md-4 col-lg-2" data-filter="accessoires">
+            <span class="cat-icon">👜</span>
+            <h3>Accessoires</h3>
+            <p class="cat-count">Sacs · Bijoux · Chaussures</p>
+          </button>
+          <button class="category-card col-6 col-md-4 col-lg-2" data-filter="maison">
+            <span class="cat-icon">🏡</span>
+            <h3>Maison</h3>
+            <p class="cat-count">Déco · Cuisine · Textile</p>
+          </button>
+          <button class="category-card col-6 col-md-4 col-lg-2" data-filter="meubles">
+            <span class="cat-icon">🪑</span>
+            <h3>Meubles</h3>
+            <p class="cat-count">Salon · Chambre · Bureau</p>
+          </button>
+          <button class="category-card col-6 col-md-4 col-lg-2" data-filter="chaussures">
+            <span class="cat-icon">👟</span>
+            <h3>Chaussures</h3>
+            <p class="cat-count">Toutes tailles</p>
+          </button>
+          <button class="category-card col-6 col-md-4 col-lg-2" data-filter="beaute">
+            <span class="cat-icon">💄</span>
+            <h3>Beauté & Soins</h3>
+            <p class="cat-count">Soins · Parfums</p>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRODUITS ================= -->
+    <section class="section section-muted" id="nouveautes">
+      <div class="container">
+        <div class="section-head">
+          <h2>Nos articles</h2>
+          <p>Des pièces uniques sélectionnées pour leur qualité</p>
+        </div>
+
+        <div class="toolbar">
+          <div class="filters" id="filters">
+            <button class="chip active" data-filter="all">Tout</button>
+            <button class="chip" data-filter="vetements">Vêtements</button>
+            <button class="chip" data-filter="accessoires">Accessoires</button>
+            <button class="chip" data-filter="maison">Maison</button>
+            <button class="chip" data-filter="meubles">Meubles</button>
+            <button class="chip" data-filter="chaussures">Chaussures</button>
+            <button class="chip" data-filter="beaute">Beauté</button>
+          </div>
+          <div class="sort">
+            <label for="sortSelect">Trier :</label>
+            <select class="form-select" id="sortSelect">
+              <option value="recent">Récent</option>
+              <option value="price-asc">Prix croissant</option>
+              <option value="price-desc">Prix décroissant</option>
+              <option value="name">Nom A → Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="product-grid row g-4" id="productGrid" aria-live="polite">
+          <!-- Cards injected by JS -->
+        </div>
+
+        <p class="empty-state" id="emptyState" hidden>
+          😔 Aucun article ne correspond à votre recherche. Essayez un autre mot-clé ou catégorie.
+        </p>
+
+        <div class="load-more-wrap">
+          <button class="btn btn-outline" id="loadMoreBtn">Afficher plus d'articles</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROMOTIONS ================= -->
+    <section class="section" id="promotions">
+      <div class="container">
+        <div class="promo-banner">
+          <div class="promo-text">
+            <span class="badge">💗 Offre de bienvenue</span>
+            <h2>-15% sur votre première commande</h2>
+            <p>Suivez-nous sur Instagram et utilisez le code <strong>GLOW15</strong> lors de votre commande.</p>
+            <a href="https://instagram.com/depot_second_glow" target="_blank" rel="noopener" class="btn btn-primary">Suivre sur Instagram</a>
+          </div>
+          <div class="promo-graphic" aria-hidden="true">🎀✨</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MISSION ================= -->
+    <section class="section section-muted" id="mission">
+      <div class="container">
+        <div class="section-head">
+          <h2>Notre mission</h2>
+          <p>Donner une seconde vie aux objets et vêtements, en permettant à chacun de faire de bonnes affaires.</p>
+        </div>
+
+        <div class="mission-grid row g-3">
+          <article class="mission-card">
+            <div class="mission-icon">♻️</div>
+            <h3>Consommation responsable</h3>
+            <p>Encourager la réutilisation et réduire le gaspillage, un article à la fois.</p>
+          </article>
+          <article class="mission-card">
+            <div class="mission-icon">👗</div>
+            <h3>Mode accessible</h3>
+            <p>Proposer des vêtements tendance à petits prix pour tous les styles et budgets.</p>
+          </article>
+          <article class="mission-card">
+            <div class="mission-icon">🏡</div>
+            <h3>Seconde vie</h3>
+            <p>Donner une nouvelle valeur aux vêtements, meubles, accessoires et articles de maison.</p>
+          </article>
+          <article class="mission-card">
+            <div class="mission-icon">✨</div>
+            <h3>Qualité avant tout</h3>
+            <p>Sélectionner des articles en bon état, vérifiés un par un avant mise en ligne.</p>
+          </article>
+          <article class="mission-card">
+            <div class="mission-icon">💗</div>
+            <h3>Économiser avec style</h3>
+            <p>Permettre à chacun de trouver de belles pièces sans dépenser beaucoup.</p>
+          </article>
+        </div>
+
+        <div class="slogan-block">
+          <p class="slogan">« Une seconde vie, un nouveau Glow ! » ✨</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-wrap row g-4 align-items-start">
+          <div class="contact-info col-lg-6">
+            <h2>Contact & commandes</h2>
+            <p>
+              Passez commande directement via Instagram. Nous répondons rapidement à vos messages
+              et préparons vos colis avec soin.
+            </p>
+            <ul class="contact-list">
+              <li>
+                <span class="ci-icon">📷</span>
+                <div>
+                  <strong>Instagram</strong>
+                  <a href="https://instagram.com/depot_second_glow" target="_blank" rel="noopener">@depot_second_glow</a>
+                </div>
+              </li>
+              <li>
+                <span class="ci-icon">💬</span>
+                <div>
+                  <strong>Messagerie</strong>
+                  <span>Message privé disponible 7j/7</span>
+                </div>
+              </li>
+              <li>
+                <span class="ci-icon">♻️</span>
+                <div>
+                  <strong>Vendez-nous vos articles</strong>
+                  <span>Déposez vos vêtements et objets en bon état</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form col-lg-6" id="contactForm">
+            <h3>Envoyez-nous un message</h3>
+            <div class="form-row">
+              <label for="cfName">Nom</label>
+              <input class="form-control" type="text" id="cfName" required placeholder="Votre nom" />
+            </div>
+            <div class="form-row">
+              <label for="cfEmail">Email</label>
+              <input class="form-control" type="email" id="cfEmail" required placeholder="votre@email.com" />
+            </div>
+            <div class="form-row">
+              <label for="cfMsg">Message</label>
+              <textarea class="form-control" id="cfMsg" rows="4" required placeholder="Votre demande…"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Envoyer le message</button>
+            <p class="form-note" id="formNote" hidden>✅ Merci ! Votre message a bien été envoyé.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <a href="#" class="logo logo-footer">
+          <span class="logo-mark">🎀</span>
+          <span class="logo-text">Depot <em>Second Glow</em></span>
+        </a>
+        <p class="footer-about">
+          Une seconde vie, un nouveau Glow ! Des articles de qualité à petits prix,
+          pour une consommation plus responsable.
+        </p>
+        <a href="https://instagram.com/depot_second_glow" target="_blank" rel="noopener" class="insta-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.31-1.46.72-2.13 1.39C1.34 2.69.93 3.36.62 4.14.32 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.46 1.39 2.13.67.67 1.34 1.08 2.13 1.39.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56.79-.31 1.46-.72 2.13-1.39.67-.67 1.08-1.34 1.39-2.13.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91-.31-.79-.72-1.46-1.39-2.13C21.31 1.34 20.64.93 19.86.62 19.1.32 18.22.13 16.95.07 15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84zM12 16a4 4 0 1 1 4-4 4 4 0 0 1-4 4zm6.41-11.85a1.44 1.44 0 1 0 1.44 1.44 1.44 1.44 0 0 0-1.44-1.44z"/></svg>
+          Suivre sur Instagram
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#categories">Catégories</a></li>
+          <li><a href="#nouveautes">Nouveautés</a></li>
+          <li><a href="#mission">Notre mission</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Catégories</h4>
+        <ul>
+          <li><a href="#categories">Vêtements</a></li>
+          <li><a href="#categories">Accessoires</a></li>
+          <li><a href="#categories">Maison</a></li>
+          <li><a href="#categories">Meubles</a></li>
+          <li><a href="#categories">Chaussures</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Info pratique</h4>
+        <ul>
+          <li>Livraison rapide</li>
+          <li>Paiement sécurisé</li>
+          <li>Retours sous 7 jours</li>
+          <li>Vendez vos articles</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© <span id="year"></span> Depot Second Glow. Tous droits réservés.</p>
+        <p class="tagline">♻️ Give it a second life · 🎀 Clothes • Home • Accessories</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Instagram button -->
+  <a href="https://instagram.com/depot_second_glow" target="_blank" rel="noopener" class="float-insta" aria-label="Contacter sur Instagram">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.31-1.46.72-2.13 1.39C1.34 2.69.93 3.36.62 4.14.32 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.46 1.39 2.13.67.67 1.34 1.08 2.13 1.39.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56.79-.31 1.46-.72 2.13-1.39.67-.67 1.08-1.34 1.39-2.13.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91-.31-.79-.72-1.46-1.39-2.13C21.31 1.34 20.64.93 19.86.62 19.1.32 18.22.13 16.95.07 15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84zM12 16a4 4 0 1 1 4-4 4 4 0 0 1-4 4zm6.41-11.85a1.44 1.44 0 1 0 1.44 1.44 1.44 1.44 0 0 0-1.44-1.44z"/></svg>
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
